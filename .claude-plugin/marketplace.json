@@ -1,0 +1,20 @@
+{
+  "name": "welder-youtube-autoposting",
+  "owner": {
+    "name": "Endless River",
+    "email": "hello@weldergtm.com",
+    "url": "https://weldergtm.com"
+  },
+  "metadata": {
+    "description": "Upload Shorts and videos to your YouTube channel from Claude, schedule them, read the numbers and answer comments.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "welder-youtube-autoposting",
+      "source": "./",
+      "description": "Upload Shorts and videos to your YouTube channel from Claude, schedule them, read the numbers and answer comments.",
+      "version": "1.0.0"
+    }
+  ]
+}

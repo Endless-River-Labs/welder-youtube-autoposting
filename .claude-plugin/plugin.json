@@ -1,0 +1,43 @@
+{
+  "name": "welder-youtube-autoposting",
+  "version": "1.0.0",
+  "description": "Upload Shorts and videos to your YouTube channel from Claude, schedule them, read the numbers and answer comments.",
+  "author": {
+    "name": "Endless River",
+    "email": "hello@weldergtm.com",
+    "url": "https://weldergtm.com"
+  },
+  "homepage": "https://weldergtm.com",
+  "repository": "https://github.com/Endless-River-Labs/welder-youtube-autoposting",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "youtube-autoposting",
+    "youtube-shorts",
+    "upload-to-youtube",
+    "youtube-uploader",
+    "youtube-scheduler",
+    "schedule-youtube-videos",
+    "shorts-scheduler",
+    "youtube-title",
+    "youtube-description",
+    "youtube-tags",
+    "youtube-thumbnail",
+    "youtube-analytics",
+    "youtube-comments",
+    "reply-to-comments",
+    "youtube-channel-manager",
+    "video-publishing",
+    "content-creator",
+    "social-media-autoposting",
+    "social-media-scheduling",
+    "content-calendar",
+    "welder"
+  ],
+  "displayName": "Welder: YouTube Autoposting",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://weldergtm.com/privacy",
+  "supportUrl": "https://weldergtm.com/support",
+  "documentationUrl": "https://weldergtm.com/docs",
+  "termsOfServiceUrl": "https://weldergtm.com/terms"
+}
